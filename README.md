@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`df0d4ffb8c008654271e0c94187cada0abf6a30b`](https://github.com/NiclasOlofsson/MiNET/commit/df0d4ffb8c008654271e0c94187cada0abf6a30b)。
+- 当前基于版本标签 v1.26.60.30，对应提交为 [`80df2b0ab8fcba150e5203c5ec0507d681530e33`](https://github.com/NiclasOlofsson/MiNET/commit/80df2b0ab8fcba150e5203c5ec0507d681530e33)。
+
+----
+
 <p align="center">
   <img src="assets/minet-logo.svg" alt="MiNET" width="420">
 </p>
